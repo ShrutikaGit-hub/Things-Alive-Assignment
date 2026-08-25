@@ -14,7 +14,7 @@ powershell
 - uvicorn app.main:app --reload
 
 ## Design Decisions
-The implementation separates responsibilities:
+The implementation separates responsibilities: 
 POST /command → parser → schema validation → registry validation → executor → response
 - The local parser translates known English phrases into one of four actions: CREATE_ALERT_RULE, QUERY_STATUS, LIST_RULES, or UNSUPPORTED.
 - Pydantic validates the action structure.
