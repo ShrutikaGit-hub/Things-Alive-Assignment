@@ -1,0 +1,1 @@
+"""Smart-facility monitoring service."""
