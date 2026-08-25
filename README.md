@@ -7,11 +7,11 @@ A small FastAPI backend for smart-facility monitoring. It accepts a natural-lang
 Requirements: Python 3.11+
 
 powershell
-cd Things_Alive_Assignment
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+- cd Things_Alive_Assignment
+- python -m venv .venv
+- .\.venv\Scripts\Activate.ps1
+- pip install -r requirements.txt
+- uvicorn app.main:app --reload
 
 ## Design Decisions
 The implementation separates responsibilities:
